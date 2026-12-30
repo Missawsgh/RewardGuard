@@ -30,7 +30,7 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Run unit tests & build release APKs
+      - name: Run unit tests and build release APKs
         run: |
           chmod +x gradlew
           ./gradlew testStandardDebugUnitTest testFullDebugUnitTest assembleStandardRelease assembleFullRelease
@@ -49,11 +49,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="${{ steps.tag.outputs.name }}"
+          cat > release_notes.md <<'NOTES'
+          ### Which APK should I download?
+          - **`app-standard-release.apk` (Recommended for phone sideloading via My Files / browser)** — Omits `BIND_ACCESSIBILITY_SERVICE` and `QUERY_ALL_PACKAGES` for Google Play Protect compatibility. Includes local DNS VPN ad blocking, Per-Game Allowlist, live DNS log, and 1-tap 60s Reward Mode via Notification & Quick Settings Tile.
+          - **`app-full-release.apk` (ADB / Developer install)** — Adds optional Accessibility Ad Assist (auto-mute + safe Skip/Close). Install via `adb install -r app-full-release.apk`.
+          NOTES
+          sed -i 's/^          //' release_notes.md
           gh release create "$TAG" \
             --title "RewardGuard $TAG" \
-            --notes "### Which APK should I download?
-- **\`app-standard-release.apk\` (Recommended for direct sideloading via My Files / browser)** — Omits \`BIND_ACCESSIBILITY_SERVICE\` and \`QUERY_ALL_PACKAGES\` for Google Play Protect compatibility. Includes local DNS VPN ad blocking, Per-Game Allowlist, live DNS log, and 1-tap 60s Reward Mode via Notification & Quick Settings Tile.
-- **\`app-full-release.apk\` (ADB / Developer install)** — Adds optional Accessibility Ad Assist (auto-mute + safe Skip/Close). Install via \`adb install -r app-full-release.apk\`." \
+            --notes-file release_notes.md \
             "app/build/outputs/apk/standard/release/app-standard-release.apk#RewardGuard $TAG Standard (Direct Sideload APK)" \
             "app/build/outputs/apk/full/release/app-full-release.apk#RewardGuard $TAG Full (ADB + Ad Assist APK)" \
             || gh release upload "$TAG" --clobber \
