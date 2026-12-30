@@ -1,0 +1,167 @@
+# RewardGuard Curated Mobile Ad & Game Ad-SDK DNS Blocklist
+# Format: plain domains, hosts-file lines, or Adblock ||domain^ rules.
+# Note: Core Google Play / Play Games / auth domains are intentionally excluded
+# so cloud saves, sign-in, and in-app stores keep working.
+
+# --- Google AdMob / DoubleClick / AdSense ---
+doubleclick.net
+googleadservices.com
+googlesyndication.com
+google-analytics.com
+adservice.google.com
+pagead2.googlesyndication.com
+tpc.googlesyndication.com
+ade.googlesyndication.com
+admob.com
+app-measurement.com
+ads.google.com
+partnerad.l.doubleclick.net
+
+# --- Unity Ads ---
+unityads.unity3d.com
+ads.unity3d.com
+auction.unityads.unity3d.com
+config.unityads.unity3d.com
+webview.unityads.unity3d.com
+adserver.unityads.unity3d.com
+cdn-highwinds.unityads.unity3d.com
+
+# --- AppLovin / MAX ---
+applovin.com
+applvn.com
+d.applovin.com
+rt.applovin.com
+ms.applovin.com
+prod-a.applovin.com
+prod-ms.applovin.com
+a.applovin.com
+
+# --- ironSource / Supersonic ---
+supersonicads.com
+ironsrc.com
+ironsrc.mobi
+outcome-ssp.supersonicads.com
+init.supersonicads.com
+logs.supersonicads.com
+events.ironsrc.mobi
+s.ironsrc.com
+
+# --- Vungle / Liftoff ---
+vungle.com
+api.vungle.com
+ads.api.vungle.com
+events.api.vungle.com
+ingest.vungle.com
+liftoff.io
+ads.liftoff.io
+
+# --- Chartboost ---
+chartboost.com
+live.chartboost.com
+da.chartboost.com
+a.chartboost.com
+
+# --- Mintegral / Mobvista ---
+mintegral.com
+mintegral.net
+rayjump.com
+mobvista.com
+net.rayjump.com
+analytics.rayjump.com
+
+# --- Pangle / ByteDance Ads ---
+pangleglobal.com
+pangle-ads.com
+is.snssdk.com
+pangolin-sdk-toutiao.com
+
+# --- Fyber / Digital Turbine / AdColony ---
+fyber.com
+inner-active.mobi
+adcolony.com
+adc3-launch.adcolony.com
+events3alt.adcolony.com
+wd.adcolony.com
+
+# --- InMobi / Tapjoy / Start.io / Smaato / MoPub ---
+inmobi.com
+inmobicdn.net
+tapjoy.com
+tapjoyads.com
+startappservice.com
+startappexchange.com
+smaato.net
+mopub.com
+ads.mopub.com
+
+# --- Meta / Facebook Audience Network ---
+an.facebook.com
+audience-network.facebook.com
+graph.facebook.com.edgekey.net
+
+# --- Amazon Ads / General Mobile Ad Exchanges & Trackers ---
+amazon-adsystem.com
+aax.amazon-adsystem.com
+adnxs.com
+adsrvr.org
+criteo.com
+criteo.net
+pubmatic.com
+rubiconproject.com
+openx.net
+casalemedia.com
+smartadserver.com
+taboola.com
+outbrain.com
+scorecardresearch.com
+flurry.com
+data.flurry.com
+adjust.com
+app.adjust.com
+appsflyer.com
+launches.appsflyer.com
+events.appsflyer.com
+branch.io
+api2.branch.io
+singular.net
+kochava.com
+crashlyticsreports-pa.googleapis.com
+ad.doubleclick.net
+ads.yahoo.com
+ads.twitter.com
+ads.tiktok.com
+log-va.tiktokv.com
+business-api.tiktok.com
+ad-delivery.net
+adsystem.com
+adtechus.com
+moatads.com
+doubleverify.com
+adsafeprotected.com
+serving-sys.com
+2mdn.net
+bidswitch.net
+lijit.com
+indexww.com
+3lift.com
+yieldmo.com
+sharethrough.com
+triplelift.com
+gumgum.com
+kargo.com
+verve.com
+pubnative.net
+bidmachine.io
+hyprmx.com
+ogury.co
+presage.io
+smaato.com
+yodo1.com
+yodo1games.com
+superawesome.tv
+kidoz.net
+moloco.com
+molocoads.com
+dsp-api.moloco.com
+bigo.sg
+bigosg.net

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RewardGuard</string>
+    <string name="accessibility_service_label">RewardGuard Ad Assist</string>
+    <string name="accessibility_service_description">Optionally mutes full-screen ads and clicks clearly labeled Skip or Close buttons once available, while protecting rewarded ad countdowns so bonuses are not lost.</string>
+    <string name="tile_reward_pause_label">Reward Pause 60s</string>
+    <string name="notification_channel_name">RewardGuard VPN Protection</string>
+    <string name="notification_channel_desc">Persistent status and one-tap 60-second Reward Mode pause controls for the local DNS filter.</string>
+</resources>
